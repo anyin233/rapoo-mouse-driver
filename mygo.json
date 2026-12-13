@@ -1,0 +1,13 @@
+{
+  "name": "Rapoo Mouse Driver",
+  "identifier": "com.local.ahub-oss",
+  "version": "1.0.0",
+  "out": "build",
+  "macos": {
+    "signingIdentity": "-",
+    "infoPlist": {
+      "LSApplicationCategoryType": "public.app-category.utilities",
+      "NSHumanReadableCopyright": "Unofficial native driver for the Rapoo VT2 MAX"
+    }
+  }
+}

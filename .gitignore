@@ -1,0 +1,9 @@
+# Build output
+/build/
+
+# Rapoo's own images, not ours to publish: kept locally, never committed
+/internal/app/assets/*.png
+/resources/icon-vendor.png
+
+# macOS
+.DS_Store
