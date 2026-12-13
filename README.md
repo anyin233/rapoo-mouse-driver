@@ -106,3 +106,7 @@ go test ./...
 ```sh
 uv run --with numpy --with pillow python tools/icon/draw.py resources/icon.png
 ```
+
+## 许可证
+
+本项目以 [MIT 许可证](LICENSE) 发布。许可证只涵盖本仓库中的代码与图标，不包括雷柏的商标和产品图片。

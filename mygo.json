@@ -7,7 +7,9 @@
     "signingIdentity": "-",
     "infoPlist": {
       "LSApplicationCategoryType": "public.app-category.utilities",
-      "NSHumanReadableCopyright": "Unofficial native driver for the Rapoo VT2 MAX"
+      "NSHumanReadableCopyright": "© 2026 anyin233. MIT License. Unofficial native driver for the Rapoo VT2 MAX."
     }
-  }
+  },
+  "license": "MIT",
+  "copyright": "© 2026 anyin233"
 }
